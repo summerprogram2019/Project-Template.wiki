@@ -10,8 +10,11 @@
 - [[Soft-Design-Specification]]
 - [[SDS-Review-Summary]]
 
-## UML Modeling
-(Each diagram should come with a description section, discussing the various considerations leading to the suggested design)
+## [UML Diagrams](https://sparxsystems.com/enterprise_architect_user_guide/8.0/modeling_languages/umldiagrams.html)
+
+A UML diagram is a representation of the components or elements of a system or process model and, depending on the type of diagram, how those elements are connected or how they interact from a particular perspective. For example, how and why an object changes state, or how requirements are realized by the process or a system.
+
+![](https://cdn.visual-paradigm.com/guide/uml/what-is-class-diagram/01-class-diagram-in-uml-diagram-hierarchy.png)
  
 ### Deployment Diagrams
 
