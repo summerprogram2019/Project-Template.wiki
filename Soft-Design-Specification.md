@@ -39,8 +39,12 @@ A State Machine diagram illustrates how an element (often a Class) can move betw
 
 ***
 
-### Deployment Diagrams
+### [Deployment Diagrams](https://sparxsystems.com/enterprise_architect_user_guide/8.0/modeling_languages/deploymentdiagram.html)
 
+A Deployment diagram shows how and where the system is to be deployed; that is, its execution architecture. Hardware devices, processors and software execution environments (system Artifacts) are reflected as Nodes, and the internal construction can be depicted by embedding or nesting Nodes. Deployment relationships indicate the deployment of Artifacts, and Manifest relationships reveal the physical implementation of components. As Artifacts are allocated to Nodes to model the system's deployment, the allocation is guided by the use of deployment specifications.
+
+A simple Deployment diagram is shown below, representing the arrangement of servers at a head office. The servers are represented by Nodes linked by either simple or aggregate Association relationships.
+![](https://sparxsystems.com/enterprise_architect_user_guide/8.0/images/example%20of%20a%20deployment%20diagram.png)
 ***
 
 ### [Class Diagrams](https://sparxsystems.com/enterprise_architect_user_guide/8.0/modeling_languages/classdiagram.html)
