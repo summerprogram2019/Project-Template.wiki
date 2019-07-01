@@ -16,6 +16,11 @@ A UML diagram is a representation of the components or elements of a system or p
 
 ![](https://cdn.visual-paradigm.com/guide/uml/what-is-class-diagram/01-class-diagram-in-uml-diagram-hierarchy.png)
  
+### [Use Case Diagrams](https://sparxsystems.com/enterprise_architect_user_guide/8.0/modeling_languages/usecasediagram.html)
+
+A Use Case diagram captures Use Cases and relationships between Actors and the subject (system). It describes the functional requirements of the system, the manner in which outside things (Actors) interact at the system boundary, and the response of the system.
+
+![](https://sparxsystems.com/enterprise_architect_user_guide/8.0/images/example%20of%20a%20use%20case%20diagram.png)
 ### Deployment Diagrams
 
 ### CRC Cards & Class Diagrams
