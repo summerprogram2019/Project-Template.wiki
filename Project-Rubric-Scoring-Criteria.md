@@ -1,11 +1,7 @@
 # Project Rubric Scoring Criteria  
 |   | Grade: A - A- 100%-86%(Exceptional)| Grade: B+ - B- 85%-70%(Good)| Grade: C+ - C- 60%-69%(Satisfactory)|	Grade: F   59% and Below(Not Satisfactory)| Total Points|
 |---|------|----------|----------|----------|----------|
-|**Presentation (10%)**|•Delivery was professional and fluent.
-•Text, graphics & structure enhanced communication of ideas.
-•Key points were clearly and concisely explained.
-•Managed time very well, dividing time between topics appropriately for their relevance.
-•No spelling, punctuation or grammar errors.
+|**Presentation (10%)**|•Delivery was professional and fluent.  •Text, graphics & structure enhanced communication of ideas.  •Key points were clearly and concisely explained.  •Managed time very well, dividing time between topics appropriately for their relevance.  •No spelling, punctuation or grammar errors.
 | •Delivery was clear and professional in nature.
 •Text, graphics & structure sup-ported communication of ideas.
 •Key points were clearly explained.
