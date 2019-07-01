@@ -28,6 +28,11 @@ Activity diagrams are used to model the behaviors of a system, and the way in wh
 
 ![](https://sparxsystems.com/enterprise_architect_user_guide/8.0/images/example%20of%20an%20activity%20diagram.png)
 
+### [State Machine Diagrams](https://sparxsystems.com/enterprise_architect_user_guide/8.0/modeling_languages/statediagram.html)
+
+A State Machine diagram illustrates how an element (often a Class) can move between states, classifying its behavior according to transition triggers and constraining guards.  Other aspects of State Machine diagrams further depict and explain movement and behavior.
+
+![](https://sparxsystems.com/enterprise_architect_user_guide/8.0/images/example%20of%20a%20state%20machine%20or%20state%20chart.png)
 ### Deployment Diagrams
 
 ### CRC Cards & Class Diagrams
