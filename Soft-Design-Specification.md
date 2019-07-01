@@ -56,7 +56,12 @@ The Class diagram captures the logical structure of the system: the Classes - in
 
 ***
 
-### Sequence Diagrams
+### [Package Diagrams](https://sparxsystems.com/enterprise_architect_user_guide/8.0/modeling_languages/packagediagram.html)
+
+Package diagrams depict the organization of model elements into packages and the dependencies amongst them, including package imports and package extensions. They also provide a visualization of the corresponding namespaces.
+The following example demonstrates a basic Package diagram.
+
+![](https://sparxsystems.com/enterprise_architect_user_guide/8.0/images/example%20of%20a%20package%20diagram.png)
 
 ***
 
