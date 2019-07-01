@@ -56,6 +56,15 @@ The Class diagram captures the logical structure of the system: the Classes - in
 
 ***
 
+
+### [Sequence Diagrams](https://sparxsystems.com/enterprise_architect_user_guide/8.0/modeling_languages/sequencediagram.html)
+
+A Sequence diagram is a structured representation of behavior as a series of sequential steps over time. It is used to depict work flow, message passing and how elements in general cooperate over time to achieve a result.
+
+![](https://sparxsystems.com/enterprise_architect_user_guide/8.0/images/example%20of%20a%20sequence%20diagram.png)
+***
+
+
 ### [Package Diagrams](https://sparxsystems.com/enterprise_architect_user_guide/8.0/modeling_languages/packagediagram.html)
 
 Package diagrams depict the organization of model elements into packages and the dependencies amongst them, including package imports and package extensions. They also provide a visualization of the corresponding namespaces.
