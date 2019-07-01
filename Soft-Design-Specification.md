@@ -21,6 +21,13 @@ A UML diagram is a representation of the components or elements of a system or p
 A Use Case diagram captures Use Cases and relationships between Actors and the subject (system). It describes the functional requirements of the system, the manner in which outside things (Actors) interact at the system boundary, and the response of the system.
 
 ![](https://sparxsystems.com/enterprise_architect_user_guide/8.0/images/example%20of%20a%20use%20case%20diagram.png)
+
+### [Activity Diagrams](https://sparxsystems.com/enterprise_architect_user_guide/8.0/modeling_languages/activitydiagram.html)
+
+Activity diagrams are used to model the behaviors of a system, and the way in which these behaviors are related in an overall flow of the system.
+
+![](https://sparxsystems.com/enterprise_architect_user_guide/8.0/images/example%20of%20an%20activity%20diagram.png)
+
 ### Deployment Diagrams
 
 ### CRC Cards & Class Diagrams
