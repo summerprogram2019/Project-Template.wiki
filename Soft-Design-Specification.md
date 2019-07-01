@@ -35,13 +35,13 @@ A State Machine diagram illustrates how an element (often a Class) can move betw
 ![](https://sparxsystems.com/enterprise_architect_user_guide/8.0/images/example%20of%20a%20state%20machine%20or%20state%20chart.png)
 ### Deployment Diagrams
 
-### CRC Cards & Class Diagrams
+### [Class Diagrams](https://sparxsystems.com/enterprise_architect_user_guide/8.0/modeling_languages/classdiagram.html)
 
-### Behaviour : Sequence and/or State Diagrams
+The Class diagram captures the logical structure of the system: the Classes - including Active and Parameterized (template) Classes - and things that make up the model. It is a static model, describing what exists and what attributes and behavior it has, rather than how something is done. Class diagrams are most useful to illustrate relationships between Classes and Interfaces. Generalizations, Aggregations and Associations are all valuable in reflecting inheritance, composition or usage, and connections, respectively.
 
-### Persistence
+![](https://sparxsystems.com/enterprise_architect_user_guide/8.0/images/example%20of%20a%20class%20diagram.png)
 
-### Non-functional Requirements
+### Sequence Diagrams
 
 #### Security
 
