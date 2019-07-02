@@ -3,7 +3,7 @@ For these two weeks, we need to translate the idea of your product to a product 
 ##  1.Related docs.  
   To formulate a solution of your product, some docs needs to be done, which includes but not limited to:  
   * [Soft Requirements Specification](https://github.com/SummerProgram2018/Project-Template/wiki/Soft-Requirements-Specification). Project vision and scope.   
-  * [Soft Design Specification](https://github.com/SummerProgram2018/Project-Template/wiki/Soft-Design-Specification). The planned structure for your prototype.  
+  * [Soft Design Specification](https://github.com/SummerProgram2018/Project-Template/wiki/Soft-Design-Specification). Planned structure for your prototype.  
   * [Iteration_1](https://github.com/SummerProgram2018/Project-Template/wiki/Iteration_1). Plan for the features to be implemented in the first development iteration. If you plan to do more than one iteration, create a plan for each iteration.  
   * [Test Plan](https://github.com/summerprogram2019/Project-Template/wiki/Test-Plan). Description of how you will test that your prototype achieves its goals.
 
