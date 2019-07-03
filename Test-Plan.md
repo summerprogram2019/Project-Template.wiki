@@ -1,4 +1,4 @@
-# Functional Tests
+# Functional Tests [[Template](https://github.com/summerprogram2019/Project-Template/blob/master/Release%20Test%20Plan%20Template.dotx?raw=true)][[ex1](https://github.com/summerprogram2019/Project-Template/raw/master/T05-Team5-UAT_1.pdf)]
 _This plan describes how you will test your system to determine that it meets the requirements outlined in the requirements specification._
 
 _Once the tests are executed, the results should be captured on this page. You should indicate which tests have passed and which tests have failed with a comment about the suspected cause of the failure._
